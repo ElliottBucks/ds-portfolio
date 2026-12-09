@@ -21,3 +21,7 @@ Mathematics and Data Science undergraduate at Oregon State University interested
 ## Resume
 
 [View my resume](Resume%20%283%29.pdf)
+
+## Contact Information
+
+[View my contact information](Contact-Information.md)
