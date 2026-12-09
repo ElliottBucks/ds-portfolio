@@ -24,4 +24,4 @@ Mathematics and Data Science undergraduate at Oregon State University interested
 
 ## Contact Information
 
-[View my career goals](DS-career-goals.html)
+[View my contact information](Contact-information.md)
